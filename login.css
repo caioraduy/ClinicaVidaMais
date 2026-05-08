@@ -1,0 +1,131 @@
+/* ------------------ RESET BÁSICO ------------------ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* ------------------ ESTRUTURA GERAL ------------------ */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e6f0ff, #f5faff);
+  color: #333;
+}
+
+/* ------------------ MENU SUPERIOR ------------------ */
+.menu {
+  display: grid;
+  grid-auto-flow: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  background: #004aad;
+  padding: 12px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  background: #0066cc;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  background: #003f8c;
+}
+
+/* ------------------ CONTEÚDO PRINCIPAL ------------------ */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center; /* Centraliza horizontalmente */
+  align-items: center;     /* Centraliza verticalmente */
+  padding: 40px;
+  position: relative;
+}
+
+/* ------------------ FORMULÁRIO DE LOGIN ------------------ */
+dialog {
+  border: none;
+  border-radius: 10px;
+  padding: 30px;
+  width: 90%;
+  max-width: 380px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+  /* Centralização absoluta */
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+h2 {
+  text-align: center;
+  color: #004aad;
+  margin-bottom: 10px;
+}
+
+label {
+  font-weight: 500;
+  color: #333;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  width: 100%;
+}
+
+/* ------------------ BOTÕES ------------------ */
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#btnFechar {
+  background: #ccc;
+  color: #333;
+}
+
+#btnFechar:hover {
+  background: #b3b3b3;
+}
+
+button[type="submit"] {
+  background: #004aad;
+  color: white;
+}
+
+button[type="submit"]:hover {
+  background: #0066cc;
+}
+
+/* ------------------ RODAPÉ ------------------ */
+footer {
+  background: #004aad;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  font-size: 0.9rem;
+}

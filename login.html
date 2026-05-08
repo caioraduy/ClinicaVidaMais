@@ -1,0 +1,45 @@
+
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login - Clínica Vida+</title>
+
+  <!-- CSS principal -->
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <!-- ------------------ MENU SUPERIOR ------------------ -->
+  <header>
+    <nav class="menu">
+        <a href="home.html">Home</a></li>
+        <a href="#login" id="btnLogin">Login</a>
+    </nav>
+  </header>
+
+  <!-- ------------------ CONTEÚDO PRINCIPAL ------------------ -->
+  <main>
+    <section class="login-container">
+    <dialog id="login">
+        <form id="formLogin">
+            <h2>Acesso ao Sistema</h2>
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" placeholder="exemplo@clinica.com">
+                <label for="senha">Senha:</label>
+                <input type="password" id="senha" name="senha" placeholder="Digite sua senha">
+                <button type="button" id="btnFechar">Fechar</button>
+                <button type="submit">Entrar</button>
+        </form>
+    </dialog>
+    </section>
+  </main>
+
+  <!-- ------------------ RODAPÉ ------------------ -->
+  <footer>
+    <p>© 2025 Clínica Vida+ — Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- Script -->
+  <script src="login.js"></script>
+</body>
+</html>
